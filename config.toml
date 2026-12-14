@@ -32,29 +32,29 @@ favicon = "static/img/avatar.jpg"
 # Enter your email
 email = "totalityhelp[at]gmail.com"
 
-copyright = { text = "Copyright © 2026 長庚生物科技股份有限公司", href = "" }
+copyright = { label = "Copyright © 2026 長庚生物科技股份有限公司", href = "" }
 directory = [
   { title = "全部生命App", links = [
-    { text = "iOS 蘋果安裝", href = "https://apps.apple.com/us/app/全部生命/id1562059559" },
-    { text = "Android 安卓安裝", href = "https://play.google.com/store/apps/details?id=app.totality" },
-    { text = "報名課程", href = "https://store.totality-of-life.com" },
-    { text = "開通序號", href = "https://store.totality-of-life.com/redeem" },
+    { label = "iOS 蘋果安裝", href = "https://apps.apple.com/us/app/全部生命/id1562059559" },
+    { label = "Android 安卓安裝", href = "https://play.google.com/store/apps/details?id=app.totality" },
+    { label = "報名課程", href = "https://store.totality-of-life.com" },
+    { label = "開通序號", href = "https://store.totality-of-life.com/redeem" },
   ] },
   { title = "購買紙本書籍", links = [
-    { text = "博客來網路書店", href = "https://search.books.com.tw/search/query/key/楊定一?sloc=reprod_k_1" },
-    { text = "天下網路書店", href = "https://shop.cwbook.com.tw/v2/Search?q=楊定一&shopId=40358" },
-    { text = "金石堂網路書店", href = "https://www.kingstone.com.tw/search/key/楊定一/adv_au/楊定一" },
+    { label = "博客來網路書店", href = "https://search.books.com.tw/search/query/key/楊定一?sloc=reprod_k_1" },
+    { label = "天下網路書店", href = "https://shop.cwbook.com.tw/v2/Search?q=楊定一&shopId=40358" },
+    { label = "金石堂網路書店", href = "https://www.kingstone.com.tw/search/key/楊定一/adv_au/楊定一" },
   ] },
   { title = "電子書平台", links = [
-    { text = "Kobo", href = "https://www.kobo.com/tw/zh/search?query=楊定一&ac=1&acp=%22楊定一%22&ac.author=楊定一&pageNumber=1" },
-    { text = "Readmoo", href = "https://readmoo.com/search/keyword?q=楊定一&kw=楊定一&pi=0&st=true" },
-    { text = "博客來", href = "https://search.books.com.tw/search/query/cat/6/qsub/E05/key/楊定一/adv_author/1/sort/1/c/1" },
-    { text = "Amazon", href = "https://www.amazon.com/s?k=楊定一&i=digital-text&dm=true&ref=sr_moz_back" },
-    { text = "Google Play 圖書", href = "https://play.google.com/store/search?q=楊定一&c=books" },
+    { label = "Kobo", href = "https://www.kobo.com/tw/zh/search?query=楊定一&ac=1&acp=%22楊定一%22&ac.author=楊定一&pageNumber=1" },
+    { label = "Readmoo", href = "https://readmoo.com/search/keyword?q=楊定一&kw=楊定一&pi=0&st=true" },
+    { label = "博客來", href = "https://search.books.com.tw/search/query/cat/6/qsub/E05/key/楊定一/adv_author/1/sort/1/c/1" },
+    { label = "Amazon", href = "https://www.amazon.com/s?k=楊定一&i=digital-text&dm=true&ref=sr_moz_back" },
+    { label = "Google Play 圖書", href = "https://play.google.com/store/search?q=楊定一&c=books" },
   ] },
   { title = "社群網站", links = [
-    { text = "Facebook", href = "https://www.facebook.com/TheTotalityOfLife" },
-    { text = "Youtube", href = "https://www.youtube.com/@totality-of-life" },
+    { label = "Facebook", href = "https://www.facebook.com/TheTotalityOfLife" },
+    { label = "Youtube", href = "https://www.youtube.com/@totality-of-life" },
   ] },
 ]
 
@@ -62,9 +62,9 @@ directory = [
 [extra.words]
 skip = "跳至主要內容"
 nav = "全站"
-menu = "選單"
+open = "選單"
 close = "關閉"
 directory = "網站連結"
 date = "%Y.%m.%d"
 not_found = "找不到你要的頁面。"
-home = "回到首頁"
+not_found_link = "回到首頁"
